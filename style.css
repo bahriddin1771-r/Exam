@@ -237,6 +237,144 @@ header {
 }
 
 
+.section2 {
+    max-width: 1200px;
+    margin: auto;
+    margin-top: 100px;
+}
+.section2 h1 {
+    text-align: center;
+    font-size: 36px;
+    font-weight: 700;
+    padding: 20px 200px;
+    color: #2D2D2D;
+}
+.sides2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+    margin-left: -100px;
+}
+.right3 {
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+}
+.right3 h3 {
+    font-size: 20px;
+    font-weight: 400;
+    color: #2D2D2D;
+    line-height: 1.6;
+}
+.line2 {
+    display: flex;
+    gap: 10px;
+}
+.mob {
+    display: none;
+}
+.blk3 {
+    width: 200px;
+    background-color: white;
+    padding-top: 20px;
+    padding-left: 20px;
+    padding-bottom: 36px;
+    border-radius: 13px;
+}
+.blk3 p {
+    color: #6D698C;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.6;
+}
+.right3 h4 {
+    color: #2D2D2D;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.6;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -337,7 +475,49 @@ header {
     #a3 {
         font-size: 13px;
     }
-
-
-
+    .section2 {
+        margin-top: 50px;
+        padding: 0 20px;
+    }
+    .section2 h1 {
+        font-size: 24px;
+        padding: 20px 0;
+    }
+    .sides2 {
+        flex-direction: column;
+        gap: 30px;
+        margin-left: 0;
+    }
+    .mob {
+        display: block;
+        text-align: center;
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 1.6;
+        color: #2D2D2D;
+    }
+    .right3 h3 {
+        display: none;
+    }
+    .sides2 img {
+        width: 100%;
+    }
+    .right3 {
+        gap: 20px;
+    }
+    .line2 {
+        flex-direction: column;
+    }
+    .blk3 {
+        width: auto;
+        padding: 20px;
+    }
+    .blk3 p br {
+        display: none;
+    }
+    .right3 h4 {
+        text-align: center;
+        font-size: 14px;
+        margin-top: 100px;
+    }
 }
