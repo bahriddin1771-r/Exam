@@ -395,6 +395,99 @@ header {
 }
 
 
+.section5 {
+    background-color: #7766FF;
+}
+.box5 {
+    max-width: 1200px;
+    margin: auto;
+
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+}
+.left5 {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding-top: 130px;
+    padding-bottom: 130px;
+}
+.left5 h1 {
+    color: white;
+    font-size: 36px;
+    font-weight: 600;
+    line-height: 1.3;
+}
+.left5 h1 span {
+    color: #FFCF3C;
+}
+.left5 p {
+    color: white;
+    font-size: 18px;
+    font-weight: 400;
+}
+.form5 {
+    width: 420px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.fld {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.fld label {
+    color: white;
+    font-size: 12px;
+    font-weight: 600;
+}
+.fld input {
+    width: 140px;
+    padding: 15px 30px;
+    background-color: white;
+    color: #6D698C;
+    border: none;
+    border-radius: 10px;
+    border-top-right-radius: 35px;
+    border-bottom-left-radius: 35px;
+}
+.agree {
+    width: 200px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.agree i {
+    color: white;
+    font-size: 10px;
+}
+.left5 .agree p {
+    color: #D5CFFF;
+    font-size: 10px;
+    line-height: 1.5;
+}
+.form5 button {
+    width: 200px;
+    padding: 15px 0;
+    background-color: #2DBC7C;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    border: none;
+    border-radius: 10px;
+    border-top-right-radius: 35px;
+    border-bottom-left-radius: 35px;
+}
+.box5 img {
+    width: 38%;
+}
+.mob3 {
+    display: none;
+}
+
 
 @media (max-width: 550px) {
     .header {
@@ -636,5 +729,50 @@ header {
         display: block;
         width: 100%;
         left: 0;
+    }
+    .section5 {
+        margin-top: 50px;
+    }
+    .box5 {
+        padding: 0 20px;
+    }
+    .left5 {
+        width: 100%;
+        gap: 20px;
+        padding-top: 40px;
+        padding-bottom: 40px;
+    }
+    .left5 h1 {
+        font-size: 20px;
+        text-align: center;
+    }
+    .left5 p {
+        font-size: 14px;
+        text-align: center;
+    }
+    .form5 {
+        width: 100%;
+        flex-direction: column;
+    }
+    .fld input {
+        width: auto;
+        padding: 18px 30px;
+    }
+    .form5 button {
+        width: auto;
+        padding: 18px 0;
+    }
+    .agree {
+        display: none;
+    }
+    .agree.mob3 {
+        display: flex;
+        width: auto;
+    }
+    .left5 .agree p {
+        text-align: left;
+    }
+    .box5 img {
+        display: none;
     }
 }
