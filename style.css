@@ -335,80 +335,64 @@ header {
 }
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+.section4 {
+    max-width: 1200px;
+    margin: auto;
+    margin-top: 100px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.left4 {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.left4 h1 {
+    color: #2D2D2D;
+    font-size: 30px;
+    font-weight: 600;
+    line-height: 1.3;
+    width: 750px;
+}
+.left4 p {
+    color: #6D698C;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.6;
+}
+.line4 {
+    display: flex;
+    gap: 40px;
+}
+.blk5 {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.blk5 p {
+    color: #2D2D2D;
+    font-size: 13px;
+    font-weight: 600;
+}
+.blk5 .fa-book-open {
+    color: #32B47A;
+    font-size: 40px;
+}
+.blk5 .fa-mobile-screen {
+    color: #EF584E;
+    font-size: 40px;
+}
+.section4 img {
+    width: 50%;
+    position: relative;
+    left: 160px;
+}
+.mob2 {
+    display: none;
+}
 
 
 
@@ -507,9 +491,6 @@ header {
     #a3 {
         font-size: 13px;
     }
-
-
-    /* section2 */
     .section2 {
         margin-top: 50px;
         padding: 0 20px;
@@ -592,5 +573,68 @@ header {
     }
     .blk4:nth-child(4) img {
         transform: scale(0.7);
+    }
+
+
+    .section4 {
+        margin-top: 50px;
+        padding: 0 20px;
+        flex-direction: column;
+    }
+    .left4 {
+        width: 100%;
+        gap: 20px;
+    }
+    .left4 h1 {
+        width: auto;
+        font-size: 20px;
+        text-align: center;
+        margin-top: 50px;
+        padding: 0 30px;
+    }
+    .left4 h1 br {
+        display: none;
+    }
+    .left4 p {
+        font-size: 14px;
+        text-align: center;
+    }
+    .left4 p br {
+        display: none;
+    }
+    .line4 {
+        flex-direction: column;
+        gap: 0;
+    }
+    .blk5:nth-child(1) {
+        margin-top: 40px;
+    }
+    .blk5:nth-child(2) {
+        margin-top: 30px;
+    }
+    .blk5 i {
+        width: 40px;
+        text-align: center;
+    }
+    .blk5 .fa-book-open, .blk5 .fa-mobile-screen {
+        font-size: 30px;
+    }
+    .blk5 p {
+        font-size: 13px;
+        text-align: left;
+    }
+    .blk5:nth-child(1) p br:nth-child(1) {
+        display: inline;
+    }
+    .blk5:nth-child(2) p {
+        width: 240px;
+    }
+    .section4 img {
+        display: none;
+    }
+    .section4 .mob2 {
+        display: block;
+        width: 100%;
+        left: 0;
     }
 }
